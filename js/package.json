@@ -1,0 +1,49 @@
+{
+  "name": "zzz-codes",
+  "version": "1.0.0",
+  "description": "Zenless Zone Zero (ZZZ) redemption codes: active and expired codes with rewards, Polychromes and dates from the free zenlesscodes.com API",
+  "keywords": [
+    "zenless zone zero",
+    "zzz",
+    "zenless",
+    "redemption codes",
+    "redeem codes",
+    "promo codes",
+    "hoyoverse",
+    "gacha",
+    "polychrome",
+    "discord bot"
+  ],
+  "homepage": "https://zenlesscodes.com",
+  "bugs": "https://github.com/ungabunga55/zzz-codes/issues",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ungabunga55/zzz-codes.git",
+    "directory": "js"
+  },
+  "license": "MIT",
+  "author": "ZenlessCodes (https://zenlesscodes.com)",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.js"
+    }
+  },
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "bin": {
+    "zzz-codes": "bin/cli.js"
+  },
+  "files": [
+    "src",
+    "bin"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test test/test.js"
+  }
+}

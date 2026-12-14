@@ -1,0 +1,41 @@
+# Publishes both packages when a tag like v1.0.1 is pushed.
+# Neither job needs a stored token: both use trusted publishing (OIDC).
+#   PyPI: add this repo and workflow as a (pending) trusted publisher for the project "zzz-codes".
+#   npm:  the first version must be published by hand (npm publish in js/); then add this
+#         workflow as a trusted publisher in the package settings on npmjs.com.
+name: publish
+on:
+  push:
+    tags: ["v*"]
+permissions:
+  id-token: write
+  contents: read
+jobs:
+  pypi:
+    runs-on: ubuntu-latest
+    environment: pypi
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: PYTHONPATH=src python -m unittest discover -s tests
+        working-directory: python
+      - run: pip install build && python -m build
+        working-directory: python
+      - uses: pypa/gh-action-pypi-publish@release/v1
+        with:
+          packages-dir: python/dist
+  npm:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          registry-url: "https://registry.npmjs.org"
+      - run: npm install -g npm@latest
+      - run: npm test
+        working-directory: js
+      - run: npm publish
+        working-directory: js

@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "zzz-codes"
+version = "1.0.0"
+description = "Zenless Zone Zero (ZZZ) redemption codes: active and expired codes with rewards, Polychromes and dates from the free zenlesscodes.com API"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "ZenlessCodes" }]
+keywords = ["zenless zone zero", "zzz", "redemption codes", "redeem codes", "promo codes", "hoyoverse", "gacha", "polychrome", "discord bot"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Topic :: Games/Entertainment",
+    "Topic :: Software Development :: Libraries",
+    "Typing :: Typed",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://zenlesscodes.com"
+Documentation = "https://zenlesscodes.com/about/#api"
+Repository = "https://github.com/ungabunga55/zzz-codes"
+Issues = "https://github.com/ungabunga55/zzz-codes/issues"
+
+[project.scripts]
+zzz-codes = "zzz_codes.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+zzz_codes = ["py.typed"]

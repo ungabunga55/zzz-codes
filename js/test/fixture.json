@@ -1,0 +1,1982 @@
+{
+  "codes": [
+    {
+      "code": "SUNBRINGERCOMBAT34",
+      "rewards": "Polychrome, \u00d750",
+      "status": "active",
+      "sources": [
+        "source2",
+        "source5"
+      ],
+      "discovered_date": "2026-12-05",
+      "discovered_date_display": "December 05, 2026",
+      "regions": [
+        "America"
+      ],
+      "polychromes": 50
+    },
+    {
+      "code": "RETURN2ZZZ",
+      "rewards": "Polychrome, \u00d760, Denny, \u00d76,666",
+      "status": "active",
+      "sources": [
+        "source1",
+        "source2",
+        "source3",
+        "source4"
+      ],
+      "discovered_date": "2026-12-04",
+      "discovered_date_display": "December 04, 2026",
+      "verified": {
+        "at": "2026-12-13T08:21:51.161192+00:00",
+        "server": "Europe"
+      },
+      "polychromes": 60
+    },
+    {
+      "code": "LEVELUP34",
+      "rewards": "Polychrome, \u00d720, Denny, \u00d72,222",
+      "status": "active",
+      "sources": [
+        "source1",
+        "source2",
+        "source3",
+        "source4",
+        "source6"
+      ],
+      "discovered_date": "2026-11-21",
+      "discovered_date_display": "November 21, 2026",
+      "verified": {
+        "at": "2026-12-13T08:21:51.161192+00:00",
+        "server": "Europe"
+      },
+      "polychromes": 20
+    },
+    {
+      "code": "INKSHIFT34",
+      "rewards": "Polychrome, \u00d720, Denny, \u00d72,222",
+      "status": "active",
+      "sources": [
+        "source1",
+        "source2",
+        "source3",
+        "source4",
+        "source6"
+      ],
+      "discovered_date": "2026-11-21",
+      "discovered_date_display": "November 21, 2026",
+      "verified": {
+        "at": "2026-12-13T08:21:51.161192+00:00",
+        "server": "Europe"
+      },
+      "polychromes": 20
+    },
+    {
+      "code": "HOLLOWRUN34",
+      "rewards": "Polychrome, \u00d720, Denny, \u00d72,222",
+      "status": "active",
+      "sources": [
+        "source1",
+        "source2",
+        "source3",
+        "source4",
+        "source6"
+      ],
+      "discovered_date": "2026-11-21",
+      "discovered_date_display": "November 21, 2026",
+      "verified": {
+        "at": "2026-12-13T03:12:50.658738+00:00",
+        "server": "Europe"
+      },
+      "polychromes": 20
+    },
+    {
+      "code": "ZZZHSRCOLLAB",
+      "rewards": "Polychrome, \u00d750",
+      "status": "active",
+      "sources": [
+        "source1",
+        "source2",
+        "source3",
+        "source4",
+        "source6"
+      ],
+      "discovered_date": "2026-11-20",
+      "discovered_date_display": "November 20, 2026",
+      "verified": {
+        "at": "2026-12-13T03:12:50.658738+00:00",
+        "server": "Europe"
+      },
+      "polychromes": 50
+    },
+    {
+      "code": "ZZZ34SUNBRINGER",
+      "rewards": "Polychrome, \u00d760, Denny, \u00d76,666",
+      "status": "active",
+      "sources": [
+        "source1",
+        "source2",
+        "source3",
+        "source4",
+        "source6"
+      ],
+      "discovered_date": "2026-11-20",
+      "discovered_date_display": "November 20, 2026",
+      "verified": {
+        "at": "2026-12-13T03:12:50.658738+00:00",
+        "server": "Europe"
+      },
+      "polychromes": 60
+    },
+    {
+      "code": "ZENLESSGIFT",
+      "rewards": "Polychrome, \u00d750, Official Investigator Log, \u00d72, W-Engine Power Supply, \u00d73, Bangboo Algorithm Module, \u00d71",
+      "status": "active",
+      "sources": [
+        "source1",
+        "source2",
+        "source3",
+        "source4",
+        "source6"
+      ],
+      "discovered_date": "2024-07-04",
+      "discovered_date_display": "July 04, 2024",
+      "verified": {
+        "at": "2026-12-13T04:17:51.734282+00:00",
+        "server": "Europe"
+      },
+      "polychromes": 50
+    }
+  ],
+  "expired": [
+    {
+      "code": "LEVELUP33",
+      "expired_date": "2026-12-02",
+      "discovered_date": "2026-10-24",
+      "rewards": "Polychrome \u00d720, Denny \u00d72,222",
+      "polychromes": 20,
+      "expired_date_display": "December 2, 2026",
+      "discovered_date_display": "October 24, 2026",
+      "sources": [
+        "source2",
+        "source4"
+      ]
+    },
+    {
+      "code": "INKSHIFT33",
+      "expired_date": "2026-12-02",
+      "discovered_date": "2026-10-24",
+      "rewards": "Polychrome \u00d720, Denny \u00d72,222",
+      "polychromes": 20,
+      "expired_date_display": "December 2, 2026",
+      "discovered_date_display": "October 24, 2026",
+      "sources": [
+        "source2",
+        "source4"
+      ]
+    },
+    {
+      "code": "HOLLOWRUN33",
+      "expired_date": "2026-12-02",
+      "discovered_date": "2026-10-23",
+      "rewards": "Polychrome \u00d720, Denny \u00d72,222",
+      "polychromes": 20,
+      "expired_date_display": "December 2, 2026",
+      "discovered_date_display": "October 23, 2026",
+      "sources": [
+        "source2",
+        "source4"
+      ]
+    },
+    {
+      "code": "3BRINGER1202",
+      "expired_date": "2026-12-02",
+      "discovered_date": "2026-12-01",
+      "rewards": "Polychrome \u00d7120",
+      "polychromes": 120,
+      "expired_date_display": "December 2, 2026",
+      "discovered_date_display": "December 1, 2026",
+      "sources": [
+        "source2",
+        "source4",
+        "source6"
+      ]
+    },
+    {
+      "code": "AGENTVRELEASE34",
+      "discovered_date": "2026-12-01",
+      "rewards": "Polychrome \u00d730",
+      "polychromes": 30,
+      "expired_date": null,
+      "expired_date_display": null,
+      "discovered_date_display": "December 1, 2026",
+      "sources": [
+        "source2"
+      ]
+    },
+    {
+      "code": "SUNCHASER",
+      "expired_date": "2026-11-22",
+      "discovered_date": "2026-11-20",
+      "rewards": "Polychrome \u00d7300, Senior Investigator Log \u00d72, W-Engine Energy Module \u00d73, Denny \u00d730,000",
+      "polychromes": 300,
+      "expired_date_display": "November 22, 2026",
+      "discovered_date_display": "November 20, 2026",
+      "sources": [
+        "source2",
+        "source4",
+        "source6"
+      ]
+    },
+    {
+      "code": "SUNBRINGER",
+      "expired_date": "2026-10-29",
+      "discovered_date": "2026-10-23",
+      "rewards": "Polychrome \u00d730",
+      "polychromes": 30,
+      "expired_date_display": "October 29, 2026",
+      "discovered_date_display": "October 23, 2026",
+      "sources": [
+        "source2",
+        "source4",
+        "source6"
+      ]
+    },
+    {
+      "code": "ZZZVOID32",
+      "expired_date": "2026-10-21",
+      "discovered_date": "2026-09-12",
+      "rewards": "Polychrome \u00d720, Denny \u00d72,222",
+      "polychromes": 20,
+      "expired_date_display": "October 21, 2026",
+      "discovered_date_display": "September 12, 2026",
+      "sources": [
+        "source2",
+        "source4",
+        "source6"
+      ]
+    },
+    {
+      "code": "ZZZINK32",
+      "expired_date": "2026-10-21",
+      "discovered_date": "2026-09-11",
+      "rewards": "Polychrome \u00d720, Denny \u00d72,222",
+      "polychromes": 20,
+      "expired_date_display": "October 21, 2026",
+      "discovered_date_display": "September 11, 2026",
+      "sources": [
+        "source2",
+        "source4",
+        "source6"
+      ]
+    },
+    {
+      "code": "ZZZGRIND32",
+      "expired_date": "2026-10-21",
+      "discovered_date": "2026-09-10",
+      "rewards": "Polychrome \u00d720, Denny \u00d72,222",
+      "polychromes": 20,
+      "expired_date_display": "October 21, 2026",
+      "discovered_date_display": "September 10, 2026",
+      "sources": [
+        "source2",
+        "source4",
+        "source6"
+      ]
+    },
+    {
+      "code": "JRNY2SKY",
+      "expired_date": "2026-10-11",
+      "discovered_date": "2026-10-09",
+      "rewards": "Polychrome \u00d7300, Senior Investigator Log \u00d72, W-Engine Energy Module \u00d73, Denny \u00d730,000",
+      "polychromes": 300,
+      "expired_date_display": "October 11, 2026",
+      "discovered_date_display": "October 9, 2026",
+      "sources": [
+        "source2",
+        "source4",
+        "source6"
+      ]
+    },
+    {
+      "code": "ZZZMEIJI",
+      "expired_date": "2026-09-08",
+      "discovered_date": "2026-07-24",
+      "rewards": "Senior Investigator Log \u00d73, W-Engine Energy Module \u00d73, Denny \u00d730,000",
+      "polychromes": 0,
+      "expired_date_display": "September 8, 2026",
+      "discovered_date_display": "July 24, 2026",
+      "sources": [
+        "source2",
+        "source4"
+      ]
+    },
+    {
+      "code": "ZZZ31REMIELLE",
+      "expired_date": "2026-09-08",
+      "discovered_date": "2026-07-17",
+      "rewards": "Polychrome \u00d760, Denny \u00d76,666",
+      "polychromes": 60,
+      "expired_date_display": "September 8, 2026",
+      "discovered_date_display": "July 17, 2026",
+      "sources": [
+        "source2",
+        "source4",
+        "source6"
+      ]
+    },
+    {
+      "code": "ZZZ2YEAR",
+      "expired_date": "2026-09-08",
+      "discovered_date": "2026-07-18",
+      "rewards": "Polychrome \u00d750",
+      "polychromes": 50,
+      "expired_date_display": "September 8, 2026",
+      "discovered_date_display": "July 18, 2026",
+      "sources": [
+        "source2",
+        "source4",
+        "source6"
+      ]
+    },
+    {
+      "code": "CBW0884678",
+      "expired_date": "2026-09-08",
+      "discovered_date": "2025-06-17",
+      "rewards": "Denny \u00d720,000",
+      "polychromes": 0,
+      "expired_date_display": "September 8, 2026",
+      "discovered_date_display": "June 17, 2025",
+      "sources": [
+        "source2",
+        "source4"
+      ]
+    },
+    {
+      "code": "FLINTWORKS",
+      "expired_date": "2026-08-30",
+      "discovered_date": "2026-08-28",
+      "rewards": "Polychrome \u00d7300, Senior Investigator Log \u00d72, W-Engine Energy Module \u00d73, Denny \u00d730,000",
+      "polychromes": 300,
+      "expired_date_display": "August 30, 2026",
+      "discovered_date_display": "August 28, 2026",
+      "sources": [
+        "source2",
+        "source4",
+        "source6"
+      ]
+    },
+    {
+      "code": "REMIELLEDANCE31",
+      "discovered_date": "2026-08-03",
+      "rewards": "Polychrome \u00d720, Official Investigator Log \u00d72, Denny \u00d78,888",
+      "polychromes": 20,
+      "expired_date": null,
+      "expired_date_display": null,
+      "discovered_date_display": "August 3, 2026",
+      "sources": [
+        "source2",
+        "source4"
+      ]
+    },
+    {
+      "code": "VOIDWATCHINGYOU",
+      "discovered_date": "2026-07-31",
+      "rewards": "Polychrome \u00d750",
+      "polychromes": 50,
+      "expired_date": null,
+      "expired_date_display": null,
+      "discovered_date_display": "July 31, 2026",
+      "sources": [
+        "source2"
+      ]
+    },
+    {
+      "code": "ZZZSTEAM",
+      "expired_date": "2026-07-29",
+      "discovered_date": "2026-06-11",
+      "rewards": "Polychrome \u00d760, Senior Investigator Log \u00d72, W-Engine Energy Module \u00d72, Denny \u00d76,666",
+      "polychromes": 60,
+      "expired_date_display": "July 29, 2026",
+      "discovered_date_display": "June 11, 2026",
+      "sources": [
+        "source2",
+        "source4"
+      ]
+    },
+    {
+      "code": "ZZZSEASON3",
+      "expired_date": "2026-07-29",
+      "discovered_date": "2026-06-09",
+      "rewards": "Polychrome \u00d750",
+      "polychromes": 50,
+      "expired_date_display": "July 29, 2026",
+      "discovered_date_display": "June 9, 2026",
+      "sources": [
+        "source2",
+        "source4",
+        "source6"
+      ]
+    },
+    {
+      "code": "ZZZ30BANGBOO",
+      "expired_date": "2026-07-29",
+      "discovered_date": "2026-06-07",
+      "rewards": "Polychrome \u00d760, Denny \u00d76,666",
+      "polychromes": 60,
+      "expired_date_display": "July 29, 2026",
+      "discovered_date_display": "June 7, 2026",
+      "sources": [
+        "source2",
+        "source4"
+      ]
+    },
+    {
+      "code": "ROSCAELIFER0617",
+      "expired_date": "2026-07-29",
+      "discovered_date": "2026-06-09",
+      "rewards": "Polychrome \u00d730",
+      "polychromes": 30,
+      "expired_date_display": "July 29, 2026",
+      "discovered_date_display": "June 9, 2026",
+      "sources": [
+        "source2",
+        "source4",
+        "source6"
+      ]
+    },
+    {
+      "code": "REMIELLE0729",
+      "expired_date": "2026-07-29",
+      "discovered_date": "2026-07-28",
+      "rewards": "Polychrome \u00d7120",
+      "polychromes": 120,
+      "expired_date_display": "July 29, 2026",
+      "discovered_date_display": "July 28, 2026",
+      "sources": [
+        "source2",
+        "source4"
+      ]
+    },
+    {
+      "code": "ZZZSUSHIRO",
+      "expired_date": "2026-07-28",
+      "discovered_date": "2026-06-11",
+      "rewards": "Senior Investigator Log \u00d73, Denny \u00d730,000",
+      "polychromes": 0,
+      "expired_date_display": "July 28, 2026",
+      "discovered_date_display": "June 11, 2026",
+      "sources": [
+        "source2",
+        "source4"
+      ]
+    },
+    {
+      "code": "ZZZY2ANNIV",
+      "expired_date": "2026-07-19",
+      "discovered_date": "2026-07-17",
+      "rewards": "Polychrome \u00d7300, Senior Investigator Log \u00d72, W-Engine Energy Module \u00d73, Denny \u00d730,000",
+      "polychromes": 300,
+      "expired_date_display": "July 19, 2026",
+      "discovered_date_display": "July 17, 2026",
+      "sources": [
+        "source2",
+        "source4"
+      ]
+    },
+    {
+      "code": "ZZZDREAMLAND",
+      "discovered_date": "2026-07-17",
+      "rewards": "Polychrome \u00d730, Denny \u00d76,666",
+      "polychromes": 30,
+      "expired_date": null,
+      "expired_date_display": null,
+      "discovered_date_display": "July 17, 2026",
+      "sources": [
+        "source2",
+        "source4"
+      ]
+    },
+    {
+      "code": "VRELEASE31",
+      "discovered_date": "2026-07-17",
+      "rewards": "Polychrome \u00d750",
+      "polychromes": 50,
+      "expired_date": null,
+      "expired_date_display": null,
+      "discovered_date_display": "July 17, 2026",
+      "sources": [
+        "source2",
+        "source4"
+      ]
+    },
+    {
+      "code": "ZZZ28ZCY1L09B",
+      "expired_date": "2026-06-17",
+      "discovered_date": "2026-05-06",
+      "rewards": "Polychrome \u00d760, Denny \u00d76,666",
+      "polychromes": 60,
+      "expired_date_display": "June 17, 2026",
+      "discovered_date_display": "May 6, 2026",
+      "sources": [
+        "source2",
+        "source4"
+      ]
+    },
+    {
+      "code": "ZZZ28HERO",
+      "expired_date": "2026-06-17",
+      "discovered_date": "2026-04-27",
+      "rewards": "Polychrome \u00d760, Denny \u00d76,666",
+      "polychromes": 60,
+      "expired_date_display": "June 17, 2026",
+      "discovered_date_display": "April 27, 2026",
+      "sources": [
+        "source2",
+        "source4",
+        "source6"
+      ]
+    },
+    {
+      "code": "ZZZ28FCY1S70N",
+      "expired_date": "2026-06-17",
+      "discovered_date": "2026-06-04",
+      "rewards": "Polychrome \u00d760, Denny \u00d76,666",
+      "polychromes": 60,
+      "expired_date_display": "June 17, 2026",
+      "discovered_date_display": "June 4, 2026",
+      "sources": [
+        "source2",
+        "source4"
+      ]
+    },
+    {
+      "code": "64GM5HQF2F",
+      "expired_date": "2026-06-17",
+      "discovered_date": "2025-05-06",
+      "rewards": "Denny \u00d720,000",
+      "polychromes": 0,
+      "expired_date_display": "June 17, 2026",
+      "discovered_date_display": "May 6, 2025",
+      "sources": [
+        "source2",
+        "source4"
+      ]
+    },
+    {
+      "code": "BEYONDTHECLOUDS",
+      "expired_date": "2026-06-08",
+      "discovered_date": "2026-06-06",
+      "rewards": "Polychrome \u00d7300, Senior Investigator Log \u00d72, W-Engine Energy Module \u00d73, Denny \u00d730,000",
+      "polychromes": 300,
+      "expired_date_display": "June 8, 2026",
+      "discovered_date_display": "June 6, 2026",
+      "sources": [
+        "source2",
+        "source4"
+      ]
+    },
+    {
+      "code": "ZZZ27ZYU9H99K",
+      "expired_date": "2026-05-06",
+      "discovered_date": "2026-03-24",
+      "rewards": "Polychrome \u00d760, Denny \u00d76,666",
+      "polychromes": 60,
+      "expired_date_display": "May 6, 2026",
+      "discovered_date_display": "March 24, 2026",
+      "sources": [
+        "source2",
+        "source4"
+      ]
+    },
+    {
+      "code": "ZZZ27XJI6B98Y",
+      "expired_date": "2026-05-06",
+      "discovered_date": "2026-03-27",
+      "rewards": "Polychrome \u00d760, Denny \u00d76,666",
+      "polychromes": 60,
+      "expired_date_display": "May 6, 2026",
+      "discovered_date_display": "March 27, 2026",
+      "sources": [
+        "source2"
+      ]
+    },
+    {
+      "code": "ZZZ27CHAMPION",
+      "expired_date": "2026-05-06",
+      "discovered_date": "2026-03-14",
+      "rewards": "Polychrome \u00d760, Denny \u00d76,666",
+      "polychromes": 60,
+      "expired_date_display": "May 6, 2026",
+      "discovered_date_display": "March 14, 2026",
+      "sources": [
+        "source2",
+        "source4",
+        "source6"
+      ]
+    },
+    {
+      "code": "PROMEIA",
+      "expired_date": "2026-04-26",
+      "discovered_date": "2026-04-24",
+      "rewards": "Polychrome \u00d7300, Senior Investigator Log \u00d72, W-Engine Energy Module \u00d73, Denny \u00d730,000",
+      "polychromes": 300,
+      "expired_date_display": "April 26, 2026",
+      "discovered_date_display": "April 24, 2026",
+      "sources": [
+        "source2",
+        "source4"
+      ]
+    },
+    {
+      "code": "ZZZCOC26",
+      "discovered_date": "2026-04-03",
+      "rewards": "W-Engine Energy Module \u00d71, Denny \u00d720,000",
+      "polychromes": 0,
+      "expired_date": null,
+      "expired_date_display": null,
+      "discovered_date_display": "April 3, 2026",
+      "sources": [
+        "source2"
+      ]
+    },
+    {
+      "code": "ZZZRAZERGOLDLAWSON",
+      "expired_date": "2026-03-31",
+      "discovered_date": "2026-02-09",
+      "rewards": "W-Engine Energy Module \u00d71, Denny \u00d720,000",
+      "polychromes": 0,
+      "expired_date_display": "March 31, 2026",
+      "discovered_date_display": "February 9, 2026",
+      "sources": [
+        "source2",
+        "source4"
+      ]
+    },
+    {
+      "code": "ZZZCUTENESS",
+      "expired_date": "2026-03-31",
+      "discovered_date": "2026-02-07",
+      "rewards": "W-Engine Energy Module \u00d71, Denny \u00d720,000",
+      "polychromes": 0,
+      "expired_date_display": "March 31, 2026",
+      "discovered_date_display": "February 7, 2026",
+      "sources": [
+        "source2",
+        "source4",
+        "source6"
+      ]
+    },
+    {
+      "code": "ZZZGIGO",
+      "expired_date": "2026-03-24",
+      "discovered_date": "2026-01-30",
+      "rewards": "Senior Investigator Log \u00d71, W-Engine Energy Module \u00d71, Denny \u00d715,000",
+      "polychromes": 0,
+      "expired_date_display": "March 24, 2026",
+      "discovered_date_display": "January 30, 2026",
+      "sources": [
+        "source2",
+        "source4",
+        "source6"
+      ]
+    },
+    {
+      "code": "ZZZANIMATE",
+      "expired_date": "2026-03-24",
+      "discovered_date": "2026-02-20",
+      "rewards": "Senior Investigator Log \u00d71, W-Engine Energy Module \u00d71, Denny \u00d715,000",
+      "polychromes": 0,
+      "expired_date_display": "March 24, 2026",
+      "discovered_date_display": "February 20, 2026",
+      "sources": [
+        "source2",
+        "source4"
+      ]
+    },
+    {
+      "code": "ZZZ26XXX1K37X",
+      "expired_date": "2026-03-24",
+      "discovered_date": "2026-02-19",
+      "rewards": "Polychrome \u00d760, Denny \u00d76,666",
+      "polychromes": 60,
+      "expired_date_display": "March 24, 2026",
+      "discovered_date_display": "February 19, 2026",
+      "sources": [
+        "source2"
+      ]
+    },
+    {
+      "code": "ZZZ26UZC2J37W",
+      "expired_date": "2026-03-24",
+      "discovered_date": "2026-02-13",
+      "rewards": "Polychrome \u00d760, Denny \u00d76,666",
+      "polychromes": 60,
+      "expired_date_display": "March 24, 2026",
+      "discovered_date_display": "February 13, 2026",
+      "sources": [
+        "source2",
+        "source4"
+      ]
+    },
+    {
+      "code": "ZZZ26KYU5C44A",
+      "expired_date": "2026-03-24",
+      "discovered_date": "2026-02-28",
+      "rewards": "Polychrome \u00d760, Denny \u00d76,666",
+      "polychromes": 60,
+      "expired_date_display": "March 24, 2026",
+      "discovered_date_display": "February 28, 2026",
+      "sources": [
+        "source2",
+        "source4"
+      ]
+    },
+    {
+      "code": "ZZZ26DELUSION",
+      "expired_date": "2026-03-24",
+      "discovered_date": "2026-02-01",
+      "rewards": "Polychrome \u00d760, Denny \u00d76,666",
+      "polychromes": 60,
+      "expired_date_display": "March 24, 2026",
+      "discovered_date_display": "February 1, 2026",
+      "sources": [
+        "source2",
+        "source4",
+        "source6"
+      ]
+    },
+    {
+      "code": "ZHAOISFREE",
+      "expired_date": "2026-03-24",
+      "discovered_date": "2025-12-20",
+      "rewards": "Polychrome \u00d750",
+      "polychromes": 50,
+      "expired_date_display": "March 24, 2026",
+      "discovered_date_display": "December 20, 2025",
+      "sources": [
+        "source2",
+        "source4",
+        "source6"
+      ]
+    },
+    {
+      "code": "MISSHISS",
+      "expired_date": "2026-03-16",
+      "discovered_date": "2026-03-14",
+      "rewards": "Polychrome \u00d7300, Senior Investigator Log \u00d72, W-Engine Energy Module \u00d73, Denny \u00d730,000",
+      "polychromes": 300,
+      "expired_date_display": "March 16, 2026",
+      "discovered_date_display": "March 14, 2026",
+      "sources": [
+        "source2",
+        "source4"
+      ]
+    },
+    {
+      "code": "NIJIDELUSION",
+      "discovered_date": "2026-02-14",
+      "rewards": "Polychrome \u00d760, Official Investigator Log \u00d72",
+      "polychromes": 60,
+      "expired_date": null,
+      "expired_date_display": null,
+      "discovered_date_display": "February 14, 2026",
+      "sources": [
+        "source2",
+        "source4"
+      ]
+    },
+    {
+      "code": "ZZZAOD0206",
+      "discovered_date": "2026-02-06",
+      "rewards": "Polychrome \u00d710, Senior Investigator Log \u00d72, W-Engine Energy Module \u00d73, Denny \u00d75,000",
+      "polychromes": 10,
+      "expired_date": null,
+      "expired_date_display": null,
+      "discovered_date_display": "February 6, 2026",
+      "sources": [
+        "source2",
+        "source4",
+        "source6"
+      ]
+    },
+    {
+      "code": "ZZZ25VOIDHUNTERRISES",
+      "expired_date": "2026-02-06",
+      "discovered_date": "2025-12-19",
+      "rewards": "Polychrome \u00d760, Denny \u00d76,666",
+      "polychromes": 60,
+      "expired_date_display": "February 6, 2026",
+      "discovered_date_display": "December 19, 2025",
+      "sources": [
+        "source2",
+        "source4"
+      ]
+    },
+    {
+      "code": "ZZZ25ROWBY",
+      "expired_date": "2026-02-06",
+      "discovered_date": "2025-12-25",
+      "rewards": "Polychrome \u00d760, Denny \u00d76,666",
+      "polychromes": 60,
+      "expired_date_display": "February 6, 2026",
+      "discovered_date_display": "December 25, 2025",
+      "sources": [
+        "source2",
+        "source4"
+      ]
+    },
+    {
+      "code": "ZZZ25QKQ6T12D",
+      "expired_date": "2026-02-06",
+      "discovered_date": "2026-01-03",
+      "rewards": "Polychrome \u00d760, Denny \u00d76,666",
+      "polychromes": 60,
+      "expired_date_display": "February 6, 2026",
+      "discovered_date_display": "January 3, 2026",
+      "sources": [
+        "source2"
+      ]
+    },
+    {
+      "code": "ZZZ25MINA",
+      "expired_date": "2026-02-06",
+      "discovered_date": "2025-12-20",
+      "rewards": "Polychrome \u00d760, Denny \u00d76,666",
+      "polychromes": 60,
+      "expired_date_display": "February 6, 2026",
+      "discovered_date_display": "December 20, 2025",
+      "sources": [
+        "source2",
+        "source4",
+        "source6"
+      ]
+    },
+    {
+      "code": "ZZZ25GINGERPALE",
+      "expired_date": "2026-02-06",
+      "discovered_date": "2025-12-24",
+      "rewards": "Polychrome \u00d760, Denny \u00d76,666",
+      "polychromes": 60,
+      "expired_date_display": "February 6, 2026",
+      "discovered_date_display": "December 24, 2025",
+      "sources": [
+        "source2",
+        "source4"
+      ]
+    },
+    {
+      "code": "ZZZ25FXH1M90I",
+      "expired_date": "2026-02-06",
+      "discovered_date": "2026-01-30",
+      "rewards": "Polychrome \u00d760, Denny \u00d76,666",
+      "polychromes": 60,
+      "expired_date_display": "February 6, 2026",
+      "discovered_date_display": "January 30, 2026",
+      "sources": [
+        "source2",
+        "source4"
+      ]
+    },
+    {
+      "code": "ZZZ25CHIKEN",
+      "expired_date": "2026-02-06",
+      "discovered_date": "2025-12-24",
+      "rewards": "Polychrome \u00d760, Denny \u00d76,666",
+      "polychromes": 60,
+      "expired_date_display": "February 6, 2026",
+      "discovered_date_display": "December 24, 2025",
+      "sources": [
+        "source2",
+        "source4"
+      ]
+    },
+    {
+      "code": "ZZZ25BZV8P33M",
+      "expired_date": "2026-02-06",
+      "discovered_date": "2026-01-19",
+      "rewards": "Polychrome \u00d760, Denny \u00d76,666",
+      "polychromes": 60,
+      "expired_date_display": "February 6, 2026",
+      "discovered_date_display": "January 19, 2026",
+      "sources": [
+        "source2",
+        "source4"
+      ]
+    },
+    {
+      "code": "BJLHLMVGCN",
+      "expired_date": "2026-02-06",
+      "discovered_date": "2025-12-30",
+      "rewards": "Denny \u00d720,000",
+      "polychromes": 0,
+      "expired_date_display": "February 6, 2026",
+      "discovered_date_display": "December 30, 2025",
+      "sources": [
+        "source2",
+        "source4"
+      ]
+    },
+    {
+      "code": "5OZ2HDP95I",
+      "expired_date": "2026-02-06",
+      "discovered_date": "2026-01-10",
+      "rewards": "Denny \u00d720,000",
+      "polychromes": 0,
+      "expired_date_display": "February 6, 2026",
+      "discovered_date_display": "January 10, 2026",
+      "sources": [
+        "source2",
+        "source4"
+      ]
+    },
+    {
+      "code": "AODDEBUT",
+      "discovered_date": "2026-02-02",
+      "rewards": "Senior Investigator Log \u00d73, Polychrome \u00d730, Denny \u00d76,666",
+      "polychromes": 30,
+      "expired_date": null,
+      "expired_date_display": null,
+      "discovered_date_display": "February 2, 2026",
+      "sources": [
+        "source2",
+        "source4",
+        "source6"
+      ]
+    },
+    {
+      "code": "DREAMINGANGEL",
+      "expired_date": "2026-02-01",
+      "discovered_date": "2026-01-30",
+      "rewards": "Polychrome \u00d7300, Senior Investigator Log \u00d72, W-Engine Energy Module \u00d73, Denny \u00d730,000",
+      "polychromes": 300,
+      "expired_date_display": "February 1, 2026",
+      "discovered_date_display": "January 30, 2026",
+      "sources": [
+        "source2",
+        "source4"
+      ]
+    },
+    {
+      "code": "ZZZCREATOR25",
+      "expired_date": "2026-01-30",
+      "discovered_date": "2025-12-19",
+      "rewards": "Polychrome \u00d720, Denny \u00d76,666",
+      "polychromes": 20,
+      "expired_date_display": "January 30, 2026",
+      "discovered_date_display": "December 19, 2025",
+      "sources": [
+        "source2",
+        "source4",
+        "source6"
+      ]
+    },
+    {
+      "code": "MEETTHEVOIDHUNTER",
+      "expired_date": "2026-01-30",
+      "discovered_date": "2025-12-20",
+      "rewards": "Polychrome \u00d730, Denny \u00d76,666, Senior Investigator Log \u00d73",
+      "polychromes": 30,
+      "expired_date_display": "January 30, 2026",
+      "discovered_date_display": "December 20, 2025",
+      "sources": [
+        "source2",
+        "source4",
+        "source6"
+      ]
+    },
+    {
+      "code": "ZZZANGELS",
+      "discovered_date": "2026-01-27",
+      "rewards": "Polychrome \u00d750",
+      "polychromes": 50,
+      "expired_date": null,
+      "expired_date_display": null,
+      "discovered_date_display": "January 27, 2026",
+      "sources": [
+        "source2",
+        "source4",
+        "source6"
+      ]
+    },
+    {
+      "code": "ZZZ24KRAMPUS",
+      "expired_date": "2025-12-30",
+      "discovered_date": "2025-11-26",
+      "rewards": "Polychrome \u00d760, Denny \u00d76,666",
+      "polychromes": 60,
+      "expired_date_display": "December 30, 2025",
+      "discovered_date_display": "November 26, 2025",
+      "sources": [
+        "source2",
+        "source4",
+        "source6"
+      ]
+    },
+    {
+      "code": "ZZZ24DILLONGOO",
+      "expired_date": "2025-12-30",
+      "discovered_date": "2025-12-23",
+      "rewards": "Polychrome \u00d760, Denny \u00d76,666",
+      "polychromes": 60,
+      "expired_date_display": "December 30, 2025",
+      "discovered_date_display": "December 23, 2025",
+      "sources": [
+        "source2",
+        "source4"
+      ]
+    },
+    {
+      "code": "ZZZ2026",
+      "discovered_date": "2025-12-30",
+      "rewards": "Senior Investigator Log \u00d75, W-Engine Energy Module \u00d72, Denny \u00d730,000",
+      "polychromes": 0,
+      "expired_date": null,
+      "expired_date_display": null,
+      "discovered_date_display": "December 30, 2025",
+      "sources": [
+        "source2",
+        "source4"
+      ]
+    },
+    {
+      "code": "SHUNGUANGWINTERGIFT",
+      "discovered_date": "2025-12-23",
+      "rewards": "Polychrome \u00d730",
+      "polychromes": 30,
+      "expired_date": null,
+      "expired_date_display": null,
+      "discovered_date_display": "December 23, 2025",
+      "sources": [
+        "source2",
+        "source4",
+        "source6"
+      ]
+    },
+    {
+      "code": "VOIDHUNTER1230",
+      "expired_date": "2025-12-21",
+      "discovered_date": "2025-12-19",
+      "rewards": "Polychrome \u00d7300, Senior Investigator Log \u00d72, W-Engine Energy Module \u00d73, Denny \u00d730,000",
+      "polychromes": 300,
+      "expired_date_display": "December 21, 2025",
+      "discovered_date_display": "December 19, 2025",
+      "sources": [
+        "source2",
+        "source4"
+      ]
+    },
+    {
+      "code": "DIALYN1125",
+      "expired_date": "2025-12-16",
+      "discovered_date": "2025-11-25",
+      "rewards": "Polychrome \u00d760, Official Investigator Log \u00d72, W-Engine Power Supply \u00d72, Bangboo Algorithm Module \u00d72",
+      "polychromes": 60,
+      "expired_date_display": "December 16, 2025",
+      "discovered_date_display": "November 25, 2025",
+      "sources": [
+        "source2",
+        "source4"
+      ]
+    },
+    {
+      "code": "ZZZ23SWEETILY",
+      "expired_date": "2025-11-26",
+      "discovered_date": "2025-10-14",
+      "rewards": "Polychrome \u00d760, Denny \u00d76,666",
+      "polychromes": 60,
+      "expired_date_display": "November 26, 2025",
+      "discovered_date_display": "October 14, 2025",
+      "sources": [
+        "source2",
+        "source4"
+      ]
+    },
+    {
+      "code": "KRAMPUS",
+      "expired_date": "2025-11-16",
+      "discovered_date": "2025-11-14",
+      "rewards": "Polychrome \u00d7300, Denny \u00d730,000, Senior Investigator Log \u00d72, W-Engine Energy Module \u00d73",
+      "polychromes": 300,
+      "expired_date_display": "November 16, 2025",
+      "discovered_date_display": "November 14, 2025",
+      "sources": [
+        "source2",
+        "source4"
+      ]
+    },
+    {
+      "code": "ZZZ22OBOLSQUAD",
+      "expired_date": "2025-10-15",
+      "discovered_date": "2025-09-04",
+      "rewards": "Polychrome \u00d760, Denny \u00d76,666",
+      "polychromes": 60,
+      "expired_date_display": "October 15, 2025",
+      "discovered_date_display": "September 4, 2025",
+      "sources": [
+        "source2",
+        "source4",
+        "source6"
+      ]
+    },
+    {
+      "code": "ZZZ22INDIANASOUF",
+      "expired_date": "2025-10-15",
+      "discovered_date": "2025-09-12",
+      "rewards": "Polychrome \u00d760, Denny \u00d76,666",
+      "polychromes": 60,
+      "expired_date_display": "October 15, 2025",
+      "discovered_date_display": "September 12, 2025",
+      "sources": [
+        "source2",
+        "source4"
+      ]
+    },
+    {
+      "code": "LUCIA1015",
+      "expired_date": "2025-10-01",
+      "discovered_date": "2025-09-29",
+      "rewards": "Polychrome \u00d7300, Denny \u00d730,000, Senior Investigator Log \u00d72, W-Engine Energy Module \u00d73",
+      "polychromes": 300,
+      "expired_date_display": "October 1, 2025",
+      "discovered_date_display": "September 29, 2025",
+      "sources": [
+        "source2",
+        "source4"
+      ]
+    },
+    {
+      "code": "ZZZ21SUMMER",
+      "expired_date": "2025-09-04",
+      "discovered_date": "2025-07-16",
+      "rewards": "Polychrome \u00d760, Denny \u00d76,666",
+      "polychromes": 60,
+      "expired_date_display": "September 4, 2025",
+      "discovered_date_display": "July 16, 2025",
+      "sources": [
+        "source2",
+        "source4",
+        "source6"
+      ]
+    },
+    {
+      "code": "ZZZ21EDDIE",
+      "expired_date": "2025-09-04",
+      "discovered_date": "2025-07-20",
+      "rewards": "Polychrome \u00d760, Denny \u00d76,666",
+      "polychromes": 60,
+      "expired_date_display": "September 4, 2025",
+      "discovered_date_display": "July 20, 2025",
+      "sources": [
+        "source2",
+        "source4"
+      ]
+    },
+    {
+      "code": "OBOLSQUAD",
+      "expired_date": "2025-08-24",
+      "discovered_date": "2025-08-22",
+      "rewards": "Polychrome \u00d7300, Denny \u00d730,000, Senior Investigator Log \u00d72, W-Engine Energy Module \u00d73",
+      "polychromes": 300,
+      "expired_date_display": "August 24, 2025",
+      "discovered_date_display": "August 22, 2025",
+      "sources": [
+        "source2",
+        "source4"
+      ]
+    },
+    {
+      "code": "YUZUHAGIFT",
+      "expired_date": "2025-07-24",
+      "discovered_date": "2025-07-18",
+      "rewards": "Denny \u00d710,000, Official Investigator Log \u00d710, W-Engine Power Supply \u00d710, Crystallized Plating Agent \u00d710",
+      "polychromes": 0,
+      "expired_date_display": "July 24, 2025",
+      "discovered_date_display": "July 18, 2025",
+      "sources": [
+        "source2",
+        "source4",
+        "source6"
+      ]
+    },
+    {
+      "code": "ALICEYUZUHA",
+      "discovered_date": "2025-07-21",
+      "rewards": "Polychrome \u00d750",
+      "polychromes": 50,
+      "expired_date": null,
+      "expired_date_display": null,
+      "discovered_date_display": "July 21, 2025",
+      "sources": [
+        "source2",
+        "source4",
+        "source6"
+      ]
+    },
+    {
+      "code": "NIJIZZZSUMMER",
+      "discovered_date": "2025-07-18",
+      "rewards": "Polychrome \u00d760",
+      "polychromes": 60,
+      "expired_date": null,
+      "expired_date_display": null,
+      "discovered_date_display": "July 18, 2025",
+      "sources": [
+        "source2",
+        "source4"
+      ]
+    },
+    {
+      "code": "ZZZMADAMISU",
+      "expired_date": "2025-07-16",
+      "discovered_date": "2025-06-19",
+      "rewards": "Polychrome \u00d760, Official Investigator Log \u00d72, W-Engine Power Supply \u00d72, Bangboo Algorithm Module \u00d72",
+      "polychromes": 60,
+      "expired_date_display": "July 16, 2025",
+      "discovered_date_display": "June 19, 2025",
+      "sources": [
+        "source2",
+        "source4"
+      ]
+    },
+    {
+      "code": "ZZZ20SIMI",
+      "expired_date": "2025-07-16",
+      "discovered_date": "2025-06-13",
+      "rewards": "Polychrome \u00d760, Denny \u00d76,666",
+      "polychromes": 60,
+      "expired_date_display": "July 16, 2025",
+      "discovered_date_display": "June 13, 2025",
+      "sources": [
+        "source2",
+        "source4"
+      ]
+    },
+    {
+      "code": "ZZZ20REGGIE",
+      "expired_date": "2025-07-16",
+      "discovered_date": "2025-06-08",
+      "rewards": "Polychrome \u00d760, Denny \u00d76,666",
+      "polychromes": 60,
+      "expired_date_display": "July 16, 2025",
+      "discovered_date_display": "June 8, 2025",
+      "sources": [
+        "source2",
+        "source4"
+      ]
+    },
+    {
+      "code": "ZZZ20NEWSEASON",
+      "expired_date": "2025-07-16",
+      "discovered_date": "2025-06-06",
+      "rewards": "Polychrome \u00d760, Denny \u00d76,666",
+      "polychromes": 60,
+      "expired_date_display": "July 16, 2025",
+      "discovered_date_display": "June 6, 2025",
+      "sources": [
+        "source2",
+        "source4",
+        "source6"
+      ]
+    },
+    {
+      "code": "ZZZ20CHIKEN",
+      "expired_date": "2025-07-16",
+      "discovered_date": "2025-06-13",
+      "rewards": "Polychrome \u00d760, Denny \u00d76,666",
+      "polychromes": 60,
+      "expired_date_display": "July 16, 2025",
+      "discovered_date_display": "June 13, 2025",
+      "sources": [
+        "source2",
+        "source4"
+      ]
+    },
+    {
+      "code": "ABZVGEWK3O",
+      "expired_date": "2025-07-16",
+      "discovered_date": "2025-06-06",
+      "rewards": "Denny \u00d720,000",
+      "polychromes": 0,
+      "expired_date_display": "July 16, 2025",
+      "discovered_date_display": "June 6, 2025",
+      "sources": [
+        "source2",
+        "source4",
+        "source6"
+      ]
+    },
+    {
+      "code": "SPOOKSHACK",
+      "expired_date": "2025-07-06",
+      "discovered_date": "2025-07-04",
+      "rewards": "Polychrome \u00d7300, Denny \u00d730,000, Senior Investigator Log \u00d72, W-Engine Energy Module \u00d73",
+      "polychromes": 300,
+      "expired_date_display": "July 6, 2025",
+      "discovered_date_display": "July 4, 2025",
+      "sources": [
+        "source2",
+        "source4"
+      ]
+    },
+    {
+      "code": "ZZZYOU",
+      "discovered_date": "2025-07-04",
+      "rewards": "Polychrome \u00d720, Denny \u00d730,000, W-Engine Energy Module \u00d75",
+      "polychromes": 20,
+      "expired_date": null,
+      "expired_date_display": null,
+      "discovered_date_display": "July 4, 2025",
+      "sources": [
+        "source2",
+        "source4"
+      ]
+    },
+    {
+      "code": "ZZZWITHUS",
+      "discovered_date": "2025-07-04",
+      "rewards": "Polychrome \u00d720, Denny \u00d730,000, Senior Investigator Log \u00d75",
+      "polychromes": 20,
+      "expired_date": null,
+      "expired_date_display": null,
+      "discovered_date_display": "July 4, 2025",
+      "sources": [
+        "source2",
+        "source4",
+        "source6"
+      ]
+    },
+    {
+      "code": "ZZZTHANK",
+      "discovered_date": "2025-07-04",
+      "rewards": "Polychrome \u00d720, Denny \u00d730,000, Senior Investigator Log \u00d75",
+      "polychromes": 20,
+      "expired_date": null,
+      "expired_date_display": null,
+      "discovered_date_display": "July 4, 2025",
+      "sources": [
+        "source2",
+        "source4"
+      ]
+    },
+    {
+      "code": "ZZZSTAYING",
+      "discovered_date": "2025-07-04",
+      "rewards": "Polychrome \u00d720, Denny \u00d730,000, Bangboo System Widget \u00d75",
+      "polychromes": 20,
+      "expired_date": null,
+      "expired_date_display": null,
+      "discovered_date_display": "July 4, 2025",
+      "sources": [
+        "source2",
+        "source4",
+        "source6"
+      ]
+    },
+    {
+      "code": "ZZZFOR",
+      "discovered_date": "2025-07-04",
+      "rewards": "Polychrome \u00d720, Denny \u00d730,000, Ether Plating Agent \u00d75",
+      "polychromes": 20,
+      "expired_date": null,
+      "expired_date_display": null,
+      "discovered_date_display": "July 4, 2025",
+      "sources": [
+        "source2",
+        "source4"
+      ]
+    },
+    {
+      "code": "ZZZ17XSZ5Y11M",
+      "expired_date": "2025-06-06",
+      "discovered_date": "2025-04-23",
+      "rewards": "Polychrome \u00d760, Denny \u00d76,666",
+      "polychromes": 60,
+      "expired_date_display": "June 6, 2025",
+      "discovered_date_display": "April 23, 2025",
+      "sources": [
+        "source2",
+        "source4"
+      ]
+    },
+    {
+      "code": "ZZZ17TIMOTHYRANDY",
+      "expired_date": "2025-06-06",
+      "discovered_date": "2025-04-23",
+      "rewards": "Polychrome \u00d760, Denny \u00d76,666",
+      "polychromes": 60,
+      "expired_date_display": "June 6, 2025",
+      "discovered_date_display": "April 23, 2025",
+      "sources": [
+        "source2",
+        "source4"
+      ]
+    },
+    {
+      "code": "ZZZ17SHOWUNFOLD",
+      "expired_date": "2025-06-06",
+      "discovered_date": "2025-04-23",
+      "rewards": "Polychrome \u00d760, Denny \u00d76,666",
+      "polychromes": 60,
+      "expired_date_display": "June 6, 2025",
+      "discovered_date_display": "April 23, 2025",
+      "sources": [
+        "source2",
+        "source4"
+      ]
+    },
+    {
+      "code": "ZZZ17EKA5B66L",
+      "expired_date": "2025-06-06",
+      "discovered_date": "2025-04-23",
+      "rewards": "Polychrome \u00d760, Denny \u00d76,666",
+      "polychromes": 60,
+      "expired_date_display": "June 6, 2025",
+      "discovered_date_display": "April 23, 2025",
+      "sources": [
+        "source2"
+      ]
+    },
+    {
+      "code": "ZZZ2NDSEASON",
+      "discovered_date": "2025-05-26",
+      "rewards": "Polychrome \u00d750",
+      "polychromes": 50,
+      "expired_date": null,
+      "expired_date_display": null,
+      "discovered_date_display": "May 26, 2025",
+      "sources": [
+        "source2",
+        "source4",
+        "source6"
+      ]
+    },
+    {
+      "code": "ZZZANNIVERSARY",
+      "expired_date": "2025-05-25",
+      "discovered_date": "2025-05-24",
+      "rewards": "Polychrome \u00d7300, Denny \u00d730,000, Senior Investigator Log \u00d72, W-Engine Energy Module \u00d73",
+      "polychromes": 300,
+      "expired_date_display": "May 25, 2025",
+      "discovered_date_display": "May 24, 2025",
+      "sources": [
+        "source2",
+        "source4"
+      ]
+    },
+    {
+      "code": "ZZZ16SPECIAL",
+      "expired_date": "2025-04-23",
+      "discovered_date": "2025-03-12",
+      "rewards": "Polychrome \u00d760, Denny \u00d76,666",
+      "polychromes": 60,
+      "expired_date_display": "April 23, 2025",
+      "discovered_date_display": "March 12, 2025",
+      "sources": [
+        "source2",
+        "source4"
+      ]
+    },
+    {
+      "code": "MOCKINGBIRD",
+      "expired_date": "2025-04-12",
+      "discovered_date": "2025-04-11",
+      "rewards": "Polychrome \u00d7300, Denny \u00d730,000, Senior Investigator Log \u00d72, W-Engine Energy Module \u00d73",
+      "polychromes": 300,
+      "expired_date_display": "April 12, 2025",
+      "discovered_date_display": "April 11, 2025",
+      "sources": [
+        "source2",
+        "source4"
+      ]
+    },
+    {
+      "code": "ZZZ15VINHETEIRO",
+      "expired_date": "2025-03-12",
+      "discovered_date": "2025-02-15",
+      "rewards": "Polychrome \u00d760, Denny \u00d76,666",
+      "polychromes": 60,
+      "expired_date_display": "March 12, 2025",
+      "discovered_date_display": "February 15, 2025",
+      "sources": [
+        "source2",
+        "source4"
+      ]
+    },
+    {
+      "code": "ZZZ15SWEETILY",
+      "expired_date": "2025-03-12",
+      "discovered_date": "2025-02-12",
+      "rewards": "Polychrome \u00d760, Denny \u00d76,666",
+      "polychromes": 60,
+      "expired_date_display": "March 12, 2025",
+      "discovered_date_display": "February 12, 2025",
+      "sources": [
+        "source2",
+        "source4"
+      ]
+    },
+    {
+      "code": "ZZZ15MOLLO",
+      "expired_date": "2025-03-12",
+      "discovered_date": "2025-01-28",
+      "rewards": "Polychrome \u00d760, Denny \u00d76,666",
+      "polychromes": 60,
+      "expired_date_display": "March 12, 2025",
+      "discovered_date_display": "January 28, 2025",
+      "sources": [
+        "source2",
+        "source4"
+      ]
+    },
+    {
+      "code": "ZZZ15MIORI",
+      "expired_date": "2025-03-12",
+      "discovered_date": "2025-02-01",
+      "rewards": "Polychrome \u00d760, Denny \u00d76,666",
+      "polychromes": 60,
+      "expired_date_display": "March 12, 2025",
+      "discovered_date_display": "February 1, 2025",
+      "sources": [
+        "source2",
+        "source4"
+      ]
+    },
+    {
+      "code": "ZZZ15MINA",
+      "expired_date": "2025-03-12",
+      "discovered_date": "2025-01-21",
+      "rewards": "Polychrome \u00d760, Denny \u00d76,666",
+      "polychromes": 60,
+      "expired_date_display": "March 12, 2025",
+      "discovered_date_display": "January 21, 2025",
+      "sources": [
+        "source2",
+        "source4"
+      ]
+    },
+    {
+      "code": "SOLDIER0ANBY",
+      "expired_date": "2025-03-01",
+      "discovered_date": "2025-02-28",
+      "rewards": "Polychrome \u00d7300, Denny \u00d730,000, Senior Investigator Log \u00d72, W-Engine Energy Module \u00d73",
+      "polychromes": 300,
+      "expired_date_display": "March 1, 2025",
+      "discovered_date_display": "February 28, 2025",
+      "sources": [
+        "source2",
+        "source4"
+      ]
+    },
+    {
+      "code": "ASTRANOMICAL",
+      "expired_date": "2025-01-11",
+      "discovered_date": "2025-01-10",
+      "rewards": "Polychrome \u00d7300, Senior Investigator Log \u00d72, W-Engine Energy Module \u00d73, Denny \u00d730,000",
+      "polychromes": 300,
+      "expired_date_display": "January 11, 2025",
+      "discovered_date_display": "January 10, 2025",
+      "sources": [
+        "source2",
+        "source4"
+      ]
+    },
+    {
+      "code": "ZZZGFN24",
+      "discovered_date": "2024-12-26",
+      "rewards": "Senior Investigator Log \u00d73, W-Engine Power Supply \u00d73, Denny \u00d720,000",
+      "polychromes": 0,
+      "expired_date": null,
+      "expired_date_display": null,
+      "discovered_date_display": "December 26, 2024",
+      "sources": [
+        "source2",
+        "source4"
+      ]
+    },
+    {
+      "code": "MIYABIRELEASE",
+      "discovered_date": "2024-12-17",
+      "rewards": "Polychrome \u00d760, Denny \u00d76,666",
+      "polychromes": 60,
+      "expired_date": null,
+      "expired_date_display": null,
+      "discovered_date_display": "December 17, 2024",
+      "sources": [
+        "source2",
+        "source4"
+      ]
+    },
+    {
+      "code": "ZZZASSEMBLE",
+      "discovered_date": "2024-12-16",
+      "rewards": "Polychrome \u00d730",
+      "polychromes": 30,
+      "expired_date": null,
+      "expired_date_display": null,
+      "discovered_date_display": "December 16, 2024",
+      "sources": [
+        "source2",
+        "source4",
+        "source6"
+      ]
+    },
+    {
+      "code": "HARUMASAFREE",
+      "discovered_date": "2024-12-10",
+      "rewards": "Polychrome \u00d750",
+      "polychromes": 50,
+      "expired_date": null,
+      "expired_date_display": null,
+      "discovered_date_display": "December 10, 2024",
+      "sources": [
+        "source2",
+        "source4"
+      ]
+    },
+    {
+      "code": "ZZZFM",
+      "discovered_date": "2024-12-07",
+      "rewards": "Ether Battery \u00d71, Senior Investigator Log \u00d73, Ether Plating Agent \u00d73, Denny \u00d750,000",
+      "polychromes": 0,
+      "expired_date": null,
+      "expired_date_display": null,
+      "discovered_date_display": "December 7, 2024",
+      "sources": [
+        "source2",
+        "source4"
+      ]
+    },
+    {
+      "code": "VOIDHUNTER",
+      "expired_date": "2024-12-07",
+      "discovered_date": "2024-12-06",
+      "rewards": "Polychrome \u00d7300, Senior Investigator Log \u00d72, W-Engine Energy Module \u00d73, Denny \u00d730,000",
+      "polychromes": 300,
+      "expired_date_display": "December 7, 2024",
+      "discovered_date_display": "December 6, 2024",
+      "sources": [
+        "source2",
+        "source4"
+      ]
+    },
+    {
+      "code": "YANAGIGIFTALL",
+      "discovered_date": "2024-11-21",
+      "rewards": "Denny \u00d710,000, Senior Investigator Log \u00d710, W-Engine Energy Module \u00d710, Crystallized Plating Agent \u00d710",
+      "polychromes": 0,
+      "expired_date": null,
+      "expired_date_display": null,
+      "discovered_date_display": "November 21, 2024",
+      "sources": [
+        "source2",
+        "source4",
+        "source6"
+      ]
+    },
+    {
+      "code": "SGJADSHBF",
+      "discovered_date": "2024-11-21",
+      "rewards": "Polychrome \u00d760, Denny \u00d76,666",
+      "polychromes": 60,
+      "expired_date": null,
+      "expired_date_display": null,
+      "discovered_date_display": "November 21, 2024",
+      "sources": [
+        "source2",
+        "source4"
+      ]
+    },
+    {
+      "code": "VIRTUALREVENGE",
+      "expired_date": "2024-10-26",
+      "discovered_date": "2024-10-25",
+      "rewards": "Polychrome \u00d7300, Senior Investigator Log \u00d72, W-Engine Energy Module \u00d73, Denny \u00d730,000",
+      "polychromes": 300,
+      "expired_date_display": "October 26, 2024",
+      "discovered_date_display": "October 25, 2024",
+      "sources": [
+        "source2",
+        "source4"
+      ]
+    },
+    {
+      "code": "ZZZ4PC",
+      "discovered_date": "2024-09-30",
+      "rewards": "Polychrome \u00d750, Official Investigator Log \u00d72, W-Engine Power Supply \u00d73, Bangboo Algorithm Module \u00d71",
+      "polychromes": 50,
+      "expired_date": null,
+      "expired_date_display": null,
+      "discovered_date_display": "September 30, 2024",
+      "sources": [
+        "source2",
+        "source4",
+        "source6"
+      ]
+    },
+    {
+      "code": "HSAHLWFEFE",
+      "discovered_date": "2024-09-26",
+      "rewards": "Polychrome \u00d760, Denny \u00d76,666",
+      "polychromes": 60,
+      "expired_date": null,
+      "expired_date_display": null,
+      "discovered_date_display": "September 26, 2024",
+      "sources": [
+        "source2",
+        "source4"
+      ]
+    },
+    {
+      "code": "TOURDEINFERNO",
+      "expired_date": "2024-09-14",
+      "discovered_date": "2024-09-13",
+      "rewards": "Polychrome \u00d7300, Senior Investigator Log \u00d72, W-Engine Energy Module \u00d73, Denny \u00d730,000",
+      "polychromes": 300,
+      "expired_date_display": "September 14, 2024",
+      "discovered_date_display": "September 13, 2024",
+      "sources": [
+        "source2",
+        "source4"
+      ]
+    },
+    {
+      "code": "BANDP43VWC7H",
+      "discovered_date": "2024-08-16",
+      "rewards": "Polychrome \u00d760, Denny \u00d76,666",
+      "polychromes": 60,
+      "expired_date": null,
+      "expired_date_display": null,
+      "discovered_date_display": "August 16, 2024",
+      "sources": [
+        "source2",
+        "source4",
+        "source6"
+      ]
+    },
+    {
+      "code": "CATCHABOO",
+      "expired_date": "2024-08-14",
+      "discovered_date": "2024-07-10",
+      "rewards": "Polychrome \u00d730",
+      "polychromes": 30,
+      "expired_date_display": "August 14, 2024",
+      "discovered_date_display": "July 10, 2024",
+      "sources": [
+        "source2",
+        "source4",
+        "source6"
+      ]
+    },
+    {
+      "code": "UNDERCOVERRNB",
+      "expired_date": "2024-08-04",
+      "discovered_date": "2024-08-03",
+      "rewards": "Polychrome \u00d7300, Senior Investigator Log \u00d72, W-Engine Energy Module \u00d73, Denny \u00d730,000",
+      "polychromes": 300,
+      "expired_date_display": "August 4, 2024",
+      "discovered_date_display": "August 3, 2024",
+      "sources": [
+        "source2",
+        "source4"
+      ]
+    },
+    {
+      "code": "ZZZFREE100",
+      "expired_date": "2024-07-11",
+      "discovered_date": "2024-06-28",
+      "rewards": "Polychrome \u00d7300, Senior Investigator Log \u00d72, W-Engine Energy Module \u00d73, Denny \u00d730,000",
+      "polychromes": 300,
+      "expired_date_display": "July 11, 2024",
+      "discovered_date_display": "June 28, 2024",
+      "sources": [
+        "source2",
+        "source4",
+        "source6"
+      ]
+    },
+    {
+      "code": "XTNDQAS44985",
+      "discovered_date": "2024-07-11",
+      "rewards": "Official Investigator Log \u00d74",
+      "polychromes": 0,
+      "expired_date": null,
+      "expired_date_display": null,
+      "discovered_date_display": "July 11, 2024",
+      "sources": [
+        "source2",
+        "source4",
+        "source6"
+      ]
+    },
+    {
+      "code": "USNC9SB4499R",
+      "discovered_date": "2024-07-11",
+      "rewards": "W-Engine Power Supply \u00d76",
+      "polychromes": 0,
+      "expired_date": null,
+      "expired_date_display": null,
+      "discovered_date_display": "July 11, 2024",
+      "sources": [
+        "source2",
+        "source4",
+        "source6"
+      ]
+    },
+    {
+      "code": "NS6U9TTLM6AV",
+      "discovered_date": "2024-07-11",
+      "rewards": "Bangboo Algorithm Module \u00d72",
+      "polychromes": 0,
+      "expired_date": null,
+      "expired_date_display": null,
+      "discovered_date_display": "July 11, 2024",
+      "sources": [
+        "source2",
+        "source4",
+        "source6"
+      ]
+    },
+    {
+      "code": "NB6D9SB4MPSZ",
+      "discovered_date": "2024-07-11",
+      "rewards": "Crystallized Plating Agent \u00d76",
+      "polychromes": 0,
+      "expired_date": null,
+      "expired_date_display": null,
+      "discovered_date_display": "July 11, 2024",
+      "sources": [
+        "source2",
+        "source4",
+        "source6"
+      ]
+    },
+    {
+      "code": "KANURBT5MQ8D",
+      "discovered_date": "2024-07-11",
+      "rewards": "Polychrome \u00d740",
+      "polychromes": 40,
+      "expired_date": null,
+      "expired_date_display": null,
+      "discovered_date_display": "July 11, 2024",
+      "sources": [
+        "source2",
+        "source4",
+        "source6"
+      ]
+    },
+    {
+      "code": "4BPDRBT459RH",
+      "discovered_date": "2024-07-11",
+      "rewards": "Denny \u00d76,000",
+      "polychromes": 0,
+      "expired_date": null,
+      "expired_date_display": null,
+      "discovered_date_display": "July 11, 2024",
+      "sources": [
+        "source2",
+        "source4",
+        "source6"
+      ]
+    },
+    {
+      "code": "ZZZ2024",
+      "discovered_date": "2024-07-04",
+      "rewards": "Polychrome \u00d750, Denny \u00d76,000",
+      "polychromes": 50,
+      "expired_date": null,
+      "expired_date_display": null,
+      "discovered_date_display": "July 4, 2024",
+      "sources": [
+        "source2",
+        "source4"
+      ]
+    },
+    {
+      "code": "ZENLESSLAUNCH",
+      "discovered_date": "2024-07-04",
+      "rewards": "Polychrome \u00d760, Denny \u00d76,666",
+      "polychromes": 60,
+      "expired_date": null,
+      "expired_date_display": null,
+      "discovered_date_display": "July 4, 2024",
+      "sources": [
+        "source2",
+        "source4",
+        "source6"
+      ]
+    },
+    {
+      "code": "VRELEASE25",
+      "rewards": "Polychrome \u00d7100",
+      "polychromes": 100,
+      "expired_date": null,
+      "discovered_date": null,
+      "expired_date_display": null,
+      "discovered_date_display": null,
+      "sources": [
+        "source4",
+        "source6"
+      ]
+    },
+    {
+      "code": "ZZZHOYOLAB",
+      "rewards": "Denny \u00d710,000, Official Investigator Log \u00d73",
+      "polychromes": 0,
+      "expired_date": null,
+      "discovered_date": null,
+      "expired_date_display": null,
+      "discovered_date_display": null,
+      "sources": [
+        "source4",
+        "source6"
+      ]
+    },
+    {
+      "code": "ZZZTVCM",
+      "rewards": "Denny \u00d76,000, Polychrome \u00d750",
+      "polychromes": 50,
+      "expired_date": null,
+      "discovered_date": null,
+      "expired_date_display": null,
+      "discovered_date_display": null,
+      "sources": [
+        "source4",
+        "source6"
+      ]
+    }
+  ],
+  "sources": {
+    "source1": {
+      "status": "success",
+      "count": 7
+    },
+    "source2": {
+      "status": "success",
+      "count": 8
+    },
+    "source3": {
+      "status": "success",
+      "count": 8
+    },
+    "source4": {
+      "status": "success",
+      "count": 7
+    },
+    "source5": {
+      "status": "success",
+      "count": 1
+    },
+    "source6": {
+      "status": "success",
+      "count": 9
+    },
+    "source7": {
+      "status": "empty",
+      "count": 0
+    }
+  },
+  "timestamp": "2026-12-13T08:21:51.160296+00:00",
+  "generated_at": "2026-12-13 08:21:51 UTC",
+  "total_polychromes": 330
+}
